@@ -27,10 +27,11 @@ yaml = YAML()
 # Raised if template contains a placeholder
 # which cannot be found.
 class PlaceholderNotFoundError(Exception):
+
     def __init__(self, placeholder):
+        """TODO: Implement this function"""
         self.placeholder = placeholder
-        self.message = 'Placeholder "{}" was not found.'.format(placeholder)
-        super().__init__(self.message)
+        super().__init__(f"Placeholder '{placeholder}' not found")
 
 
 def replace(yaml_dict, template_dict):
