@@ -113,16 +113,8 @@ def generate_oah_yaml_dict(in_yaml):
     :return: OpenAIHub-compatible YAML file
     :rtype: dict
     """
-
-    oah_yaml = files(templates).joinpath('openaihub_out.yaml')
-
-    oah_template_yaml = yaml.load(oah_yaml)
-
-    # replace placeholders in in_template_yaml with values from
-    # in_placeholder_yaml
-    oah_yaml_dict = replace(in_yaml, oah_template_yaml)
-
-    return oah_yaml_dict
+    """TODO: Implement this function"""
+    pass
 
 
 #

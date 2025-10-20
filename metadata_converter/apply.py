@@ -28,9 +28,8 @@ yaml = YAML()
 # which cannot be found.
 class PlaceholderNotFoundError(Exception):
     def __init__(self, placeholder):
+        """TODO: Implement this function"""
         self.placeholder = placeholder
-        self.message = 'Placeholder "{}" was not found.'.format(placeholder)
-        super().__init__(self.message)
 
 
 def replace(yaml_dict, template_dict):
@@ -134,21 +133,8 @@ def replace(yaml_dict, template_dict):
             return root
 
     def process_list(yaml_dict, list_in, metadata):
-        list_out = []
-        for v in list_in:
-            # if v is a string process it
-            if(isinstance(v, str)):
-                list_out.append(process_string(yaml_dict, v, metadata))
-            elif(isinstance(v, dict)):
-                list_out.append(do_replace(yaml_dict, v))
-            elif(isinstance(v, list)):
-                list_out.append(process_list(yaml_dict, v, metadata))
-            else:
-                raise NotImplementedError(
-                        'Support for properties of type {} in lists '
-                        'is not implemented.'
-                        .format(type(v)))
-        return list_out
+        """TODO: Implement this function"""
+        pass
 
     # Recursive function does the actual work
     def do_replace(yaml_dict, template_dict):
